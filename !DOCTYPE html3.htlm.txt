@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML Text Formatting</title>
+</head>
+<body>
+
+  <center>
+    <h1>The Power of HTML Text Formatting</h1>
+    <h2><i>Simple text, big Impact.</i></h2>
+    <p>
+      HTML provides many useful tags to format text and make it more readable,<br>
+      beautiful, and meaningful.
+    </p>
+  </center>
+
+  <hr>
+
+  <h2>1. Introduction</h2>
+  <p>In this page, we will explore different text formatting styles provided by HTML.</p>
+  <p>These tags help in creating structured and well-formatted content for websites.</p>
+
+  <hr>
+
+  <h2>2. Basic Formatting</h2>
+  <p>This is normal text.</p>
+  <p>This is <b>bold text.</b></p>
+  <p>This is <i>italic text.</i></p>
+  <p>This is <u>underlined text.</u></p>
+  <p>This is <mark>marked text.</mark></p>
+  <p>This is <del>strikethrough text.</del></p>
+
+  <h2>3. Subscript and Superscript</h2>
+  <p>Water is written as H<sub>2</sub>O.</p>
+  <p>The formula for square is x<sup>2</sup>.</p>
+  <p>E = mc<sup>2</sup> is one of the most famous equations.</p>
+
+  <h2>4. Small and Big Text</h2>
+  <p>This is normal text.</p>
+  <p><small>This is small text.</small></p>
+  <p><big>This is big text.</big></p>
+
+  <h2>5. Centered Text</h2>
+  <center>
+    <p>This text is centered.</p>
+    <p>It is often used for headings,</p>
+    <p>quotes, or important lines.</p>
+  </center>
+
+  <h2>6. Long Text Example (Article Style)</h2>
+  <h3>The Importance of Learning Web Development</h3>
+  <p>In today’s digital world, web development has become one of the most in-demand skills.</p>
+  <p>It helps you build websites and web applications that are useful and accessible to millions of people.</p>
+  <p>Learning HTML is the first step toward becoming a successful web developer.</p>
+
+  <blockquote>
+    <i>“The beautiful thing about learning is that no one can take it away from you.”</i>
+  </blockquote>
+
+  <p>
+    Consistency, practice, and patience are the keys to mastery. Keep learning, keep building,
+    and one day you will look back and see how far you’ve come.
+  </p>
+
+  <hr>
+
+  <h2>7. Mixed Formatting in a Sentence</h2>
+  <p>
+    Learning HTML is <u>easy</u> but mastering it takes <b>time</b> and
+    <i>practice</i>. Stay <mark><b>consistent</b></mark>, avoid distractions,
+    and never <del>give up</del> on your goals.
+  </p>
+
+  <h2>8. Poetry / Quote Example</h2>
+  <center>
+    <p>Dream, dream, dream.</p>
+    <p>Dreams transform into thoughts.</p>
+    <p>And thoughts result in action.</p>
+    <p>— A. P. J. Abdul Kalam</p>
+  </center>
+
+  <h2>9. Notes (Small Text Block)</h2>
+  <small>
+    <p>HTML is not a programming language; it is a markup language used to structure content on the web.</p>
+    <p>It works with CSS for styling and JavaScript for interactivity.</p>
+    <p>These formatting tags may look simple, but they play a powerful role in content presentation.</p>
+  </small>
+
+</body>
+</html>
